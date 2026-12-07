@@ -1,0 +1,32 @@
+# ============================================
+# DueDay Backend - Git İstisnalar Dosyası
+# ============================================
+
+# Ortam değişkenleri (hassas bilgiler)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# İşletim Sistemi
+.DS_Store
+Thumbs.db
+
+# Test ve Kapsam
+.pytest_cache/
+htmlcov/
+.coverage

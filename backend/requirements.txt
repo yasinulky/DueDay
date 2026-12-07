@@ -1,0 +1,38 @@
+# ============================================
+# DueDay Backend - Gerekli Kütüphaneler
+# ============================================
+# Kurulum: pip install -r requirements.txt
+# ============================================
+
+# Web Framework - Asenkron, yüksek performanslı REST API
+fastapi
+
+# ASGI Sunucu - FastAPI uygulamasını çalıştırmak için
+uvicorn[standard]
+
+# ORM - Veritabanı işlemleri için (SQL Injection koruması sağlar)
+sqlalchemy
+
+# PostgreSQL Sürücüsü - SQLAlchemy'nin PostgreSQL ile iletişimi için
+psycopg2-binary
+
+# Veri Doğrulama - Gelen/giden JSON verilerinin tip kontrolü
+pydantic
+
+# Ortam Değişkenleri - .env dosyasından hassas bilgileri okumak için
+python-dotenv
+
+# Pydantic Ayar Yönetimi - Yapılandırma dosyalarını yönetmek için
+pydantic-settings
+
+# E-posta Doğrulama - Pydantic'in EmailStr alanı için gerekli
+email-validator
+
+# Şifre Hashleme - Bcrypt algoritması ile güvenli şifre saklama
+passlib[bcrypt]
+
+# JWT Token - JSON Web Token üretimi ve doğrulaması
+python-jose[cryptography]
+
+# Form Verisi - OAuth2 login formu (username/password) için gerekli
+python-multipart
